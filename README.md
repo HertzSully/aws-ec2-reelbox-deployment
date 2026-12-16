@@ -137,6 +137,40 @@ The following components were successfully validated:
 - NGINX configuration
 - HTTP 200 health check
 - External browser access
+### Deployment Screenshots
+
+#### 1. Local Application Deployment
+Initial application validation on Windows.
+
+![Local Deployment](screenshots/01-local-deployment.png)
+
+#### 2. AWS EC2 Infrastructure
+Successful EC2 instance health checks.
+
+![EC2 Status](screenshots/02-ec2-status.png)
+
+#### 3. MySQL Database Initialization
+Successful creation of 11 database tables.
+
+![MySQL Tables](screenshots/03-mysql-tables.png)
+
+#### 4. Linux Memory Optimization
+Configuration of 2 GiB swap space to support
+the memory-constrained EC2 instance.
+
+![Swap Memory](screenshots/04-swap-memory.png)
+
+#### 5. NGINX Health Check
+Successful HTTP 200 OK response through
+the NGINX reverse proxy.
+
+![NGINX Health Check](screenshots/05-nginx-healthcheck.png)
+
+#### 6. Successful AWS Deployment
+ReelBox running on Amazon EC2 and accessible
+from an external web browser.
+
+![AWS Deployment](screenshots/06-aws-deployment.png)
 
 ## 9. Key Lessons Learned
 
