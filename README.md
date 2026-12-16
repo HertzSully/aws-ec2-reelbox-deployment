@@ -15,33 +15,23 @@ The objective was to gain practical experience in cloud infrastructure provision
 
 The application was first deployed locally on Windows before being deployed on AWS.
 
-## 2. Architecture
+## 2. AWS Architecture
 
-```text
-User / Web Browser
-        |
-        | HTTP - Port 80
-        v
-AWS Security Group
-        |
-        v
-Amazon EC2 - Ubuntu Linux
-        |
-      NGINX
-   Reverse Proxy
-        |
-        | Port 8000
-        v
-     Gunicorn
-        |
-   Python / Flask
-        |
-        | Port 3306
-        v
-      MySQL
+```mermaid
+graph TD
+    A[Web Browser] -->|HTTP 80| B[Security Group]
+
+    subgraph AWS Cloud
+        subgraph Amazon EC2
+            B --> C[NGINX]
+            C -->|Port 8000| D[Gunicorn]
+            D --> E[Python Flask]
+            E -->|Port 3306| F[(MySQL)]
+        end
+    end
 ```
 
-All application components and the database are hosted on a single EC2 instance.
+All application components and the database are hosted on a single Amazon EC2 instance.
 
 ## 3. Technologies Used
 
